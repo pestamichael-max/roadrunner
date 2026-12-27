@@ -1,0 +1,10 @@
+Roadrunner
+Copyright 2026 Griswold & Hamilton
+
+tests/vectors.file.txt is copied without alteration from Rattle
+(https://github.com/anthropics/rattle, commit
+3237c1496bb7566637d2bacf51c67d8c984d4e56,
+antt/crates/antt-export/tests/vectors.file.txt),
+Copyright 2026 Anthropic PBC, licensed under the Apache License 2.0.
+
+Roadrunner is not affiliated with, nor endorsed by, Anthropic.
